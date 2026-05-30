@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shaji Abraham, Ph.D. | Sr. Scientist · Immuno-Oncology · Drug Discovery</title>
+<meta name="description" content="Portfolio of Shaji Abraham, Ph.D. — 15+ years in antibody drug discovery, immuno-oncology, bioanalytical sciences, and translational research. 25 publications, 2 patents, 20+ scientists mentored.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --teal:        #1D9E75;
+    --teal-dark:   #085041;
+    --teal-mid:    #0F6E56;
+    --teal-light:  #E1F5EE;
+    --teal-pale:   #9FE1CB;
+    --purple:      #534AB7;
+    --purple-dark: #3C3489;
+    --purple-light:#EEEDFE;
+    --purple-pale: #AFA9EC;
+    --coral:       #D85A30;
+    --coral-light: #FAECE7;
+    --blue:        #185FA5;
+    --amber:       #BA7517;
+    --text-primary:   #1a1a1a;
+    --text-secondary: #555;
+    --text-muted:     #888;
+    --bg:          #fafaf8;
+    --bg-card:     #ffffff;
+    --bg-surface:  #f4f3ef;
+    --border:      rgba(0,0,0,0.08);
+    --border-mid:  rgba(0,0,0,0.13);
+    --radius-sm:   6px;
+    --radius-md:   10px;
+    --radius-lg:   16px;
+    --shadow-sm:   0 1px 3px rgba(0,0,0,0.07);
+    --shadow-md:   0 4px 16px rgba(0,0,0,0.08);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text-primary);
+    line-height: 1.65;
+    font-size: 15px;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(250,250,248,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 0.5px solid var(--border);
+    padding: 0 2rem;
+  }
+  .nav-inner {
+    max-width: 900px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 56px;
+  }
+  .nav-logo { font-family: 'DM Serif Display', serif; font-size: 1.1rem; color: var(--text-primary); text-decoration: none; }
+  .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+  .nav-links a { font-size: 13px; color: var(--text-secondary); text-decoration: none; transition: color 0.15s; }
+  .nav-links a:hover { color: var(--teal); }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, #042C53 0%, #085041 35%, #1D9E75 65%, #534AB7 100%);
+    padding: 5rem 2rem 4rem;
+    position: relative; overflow: hidden;
+  }
+  .hero::before {
+    content: ''; position: absolute; top: -100px; right: -100px;
+    width: 420px; height: 420px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,255,255,0.06) 0%, transparent 70%);
+  }
+  .hero::after {
+    content: ''; position: absolute; bottom: -80px; left: -60px;
+    width: 280px; height: 280px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,255,255,0.04) 0%, transparent 70%);
+  }
+  .hero-inner { max-width: 900px; margin: 0 auto; position: relative; z-index: 1; }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 24px; padding: 5px 14px;
+    font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
+    color: rgba(255,255,255,0.85); margin-bottom: 1.5rem;
+  }
+  .hero h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(2.2rem, 5vw, 3.4rem);
+    font-weight: 400; line-height: 1.1;
+    color: #fff; margin-bottom: 0.4rem;
+  }
+  .hero h1 em { color: var(--teal-pale); font-style: italic; }
+  .hero-subtitle {
+    font-size: 1rem; color: rgba(255,255,255,0.7);
+    line-height: 1.6; margin-bottom: 2rem; max-width: 600px;
+  }
+  .hero-stats {
+    display: flex; gap: 2.5rem; flex-wrap: wrap;
+    padding: 1.5rem 0; border-top: 0.5px solid rgba(255,255,255,0.15);
+    border-bottom: 0.5px solid rgba(255,255,255,0.15);
+    margin-bottom: 2rem;
+  }
+  .stat-num {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2.2rem; color: var(--teal-pale); display: block; line-height: 1;
+  }
+  .stat-label { font-size: 11px; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 0.07em; margin-top: 4px; }
+  .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 11px 24px; border-radius: 28px; font-size: 14px;
+    font-family: 'DM Sans', sans-serif; font-weight: 500; cursor: pointer;
+    text-decoration: none; transition: all 0.2s; border: none;
+  }
+  .btn-white { background: #fff; color: var(--teal-dark); }
+  .btn-white:hover { background: var(--teal-pale); }
+  .btn-outline { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,0.45); }
+  .btn-outline:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.7); }
+
+  /* ── LAYOUT ── */
+  .container { max-width: 900px; margin: 0 auto; padding: 0 2rem; }
+  .section { padding: 3.5rem 0; }
+  .section + .section { border-top: 0.5px solid var(--border); }
+  .section-eyebrow {
+    font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em;
+    color: var(--teal); font-weight: 500; margin-bottom: 0.5rem;
+  }
+  .section-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.75rem; font-weight: 400;
+    color: var(--text-primary); margin-bottom: 1.75rem;
+  }
+
+  /* ── ABOUT ── */
+  .about-text {
+    font-size: 1.05rem; line-height: 1.85; color: var(--text-secondary);
+    max-width: 720px;
+  }
+  .about-text strong { color: var(--text-primary); font-weight: 500; }
+
+  /* ── VALUE BANNER ── */
+  .value-banner {
+    background: linear-gradient(135deg, var(--teal-dark) 0%, var(--teal) 55%, var(--purple) 100%);
+    border-radius: var(--radius-lg); padding: 2rem; margin-bottom: 0;
+  }
+  .value-banner-eyebrow {
+    font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em;
+    color: rgba(255,255,255,0.6); margin-bottom: 1.25rem;
+  }
+  .value-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .vp {
+    background: rgba(255,255,255,0.1); border: 0.5px solid rgba(255,255,255,0.18);
+    border-radius: var(--radius-md); padding: 1rem 1.1rem;
+    transition: background 0.2s;
+  }
+  .vp:hover { background: rgba(255,255,255,0.16); }
+  .vp-icon { font-size: 20px; color: var(--teal-pale); margin-bottom: 7px; }
+  .vp-title { font-size: 13px; font-weight: 500; color: #fff; margin-bottom: 4px; }
+  .vp-desc { font-size: 12px; color: rgba(255,255,255,0.65); line-height: 1.55; }
+
+  /* ── SOFT SKILLS ── */
+  .soft-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+  .soft-card {
+    background: var(--bg-card); border: 0.5px solid var(--border);
+    border-radius: var(--radius-lg); padding: 1.1rem 1.25rem;
+    box-shadow: var(--shadow-sm); transition: box-shadow 0.2s;
+  }
+  .soft-card:hover { box-shadow: var(--shadow-md); }
+  .soft-top { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .soft-icon { font-size: 20px; }
+  .soft-name { font-size: 14px; font-weight: 500; color: var(--text-primary); }
+  .soft-proof { font-size: 12px; color: var(--text-secondary); line-height: 1.55; padding-left: 30px; }
+  .soft-bar { height: 3px; border-radius: 2px; background: #eee; margin: 8px 0 0 30px; }
+  .soft-bar-fill { height: 3px; border-radius: 2px; }
+
+  /* ── CORE SKILLS ── */
+  .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+  .skill-card {
+    background: var(--bg-card); border: 0.5px solid var(--border);
+    border-radius: var(--radius-lg); padding: 1.1rem 1.25rem;
+    box-shadow: var(--shadow-sm); transition: box-shadow 0.2s, border-color 0.2s;
+  }
+  .skill-card:hover { box-shadow: var(--shadow-md); border-color: var(--teal); }
+  .skill-icon { font-size: 22px; color: var(--teal); margin-bottom: 8px; }
+  .skill-name { font-size: 14px; font-weight: 500; color: var(--text-primary); margin-bottom: 5px; }
+  .skill-desc { font-size: 12px; color: var(--text-secondary); line-height: 1.5; }
+
+  /* ── MOLBIO DEEP DIVE ── */
+  .molbio-box {
+    background: var(--bg-surface); border: 0.5px solid var(--border);
+    border-radius: var(--radius-lg); overflow: hidden; margin-top: 1.5rem;
+  }
+  .molbio-header-row {
+    padding: 1.25rem 1.5rem; border-bottom: 0.5px solid var(--border);
+    display: flex; align-items: center; gap: 12px; background: var(--bg-card);
+  }
+  .molbio-header-row i { font-size: 22px; color: var(--teal); }
+  .molbio-header-title { font-size: 14px; font-weight: 500; color: var(--text-primary); }
+  .molbio-header-sub { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+  .tab-bar { display: flex; background: var(--bg-card); border-bottom: 0.5px solid var(--border); }
+  .tab-btn {
+    flex: 1; padding: 11px 8px; font-size: 12px; font-weight: 500; font-family: 'DM Sans', sans-serif;
+    border: none; background: transparent; cursor: pointer;
+    color: var(--text-muted); border-bottom: 2px solid transparent; transition: all 0.15s;
+  }
+  .tab-btn.active { color: var(--teal); border-bottom-color: var(--teal); background: var(--bg-surface); }
+  .tab-btn:hover:not(.active) { color: var(--text-primary); background: var(--bg-surface); }
+  .tab-content { display: none; padding: 1.5rem; }
+  .tab-content.active { display: block; }
+  .sub-label {
+    font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--text-muted); font-weight: 500; margin: 1rem 0 0.5rem;
+  }
+  .sub-label:first-child { margin-top: 0; }
+  .tag-cloud { display: flex; flex-wrap: wrap; gap: 7px; }
+  .tag {
+    padding: 4px 11px; border-radius: 20px; font-size: 12px; font-weight: 500;
+  }
+  .tag-teal   { background: #E1F5EE; color: #085041; }
+  .tag-purple { background: #EEEDFE; color: #3C3489; }
+  .tag-coral  { background: #FAECE7; color: #993C1D; }
+  .tag-blue   { background: #E6F1FB; color: #0C447C; }
+  .tag-amber  { background: #FAEEDA; color: #633806; }
+
+  .vector-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 0.75rem; }
+  .vector-card {
+    background: var(--bg-card); border: 0.5px solid var(--border);
+    border-radius: var(--radius-md); padding: 0.9rem 1rem;
+  }
+  .vector-type { font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--teal); font-weight: 600; margin-bottom: 3px; }
+  .vector-name { font-size: 13px; font-weight: 500; color: var(--text-primary); margin-bottom: 4px; }
+  .vector-use { font-size: 11px; color: var(--text-secondary); line-height: 1.45; }
+
+  .sw-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin-top: 0.75rem; }
+  .sw-card {
+    background: var(--bg-card); border: 0.5px solid var(--border);
+    border-radius: var(--radius-md); padding: 0.9rem 1rem;
+    display: flex; gap: 10px; align-items: flex-start;
+  }
+  .sw-card i { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+  .sw-name { font-size: 13px; font-weight: 500; color: var(--text-primary); }
+  .sw-use { font-size: 11px; color: var(--text-secondary); margin-top: 2px; line-height: 1.4; }
+
+  /* ── TIMELINE ── */
+  .timeline { position: relative; padding-left: 2rem; }
+  .timeline::before {
+    content: ''; position: absolute; left: 6px; top: 6px; bottom: 0;
+    width: 2px; background: linear-gradient(180deg, var(--teal), var(--purple));
+  }
+  .exp-item { margin-bottom: 2.25rem; position: relative; }
+  .exp-dot {
+    position: absolute; left: -1.73rem; top: 5px;
+    width: 14px; height: 14px; border-radius: 50%;
+    border: 2.5px solid var(--bg); box-shadow: 0 0 0 1.5px var(--teal);
+    background: var(--teal);
+  }
+  .exp-dot.purple { background: var(--purple); box-shadow: 0 0 0 1.5px var(--purple); }
+  .exp-role { font-size: 1rem; font-weight: 500; color: var(--text-primary); margin-bottom: 2px; }
+  .exp-company { font-size: 13px; color: var(--teal); font-weight: 500; }
+  .exp-date { font-size: 12px; color: var(--text-muted); margin-top: 2px; margin-bottom: 8px; }
+  .exp-bullets { padding-left: 1rem; }
+  .exp-bullets li { font-size: 13px; color: var(--text-secondary); line-height: 1.65; margin-bottom: 4px; }
+
+  /* ── MENTOR ── */
+  .mentor-box {
+    background: linear-gradient(135deg, #EEEDFE, #E1F5EE);
+    border-radius: var(--radius-lg); padding: 2rem;
+    border: 0.5px solid var(--purple-pale);
+  }
+  .mentor-box-title { font-family: 'DM Serif Display', serif; font-size: 1.3rem; color: var(--purple-dark); margin-bottom: 0.75rem; font-weight: 400; }
+  .mentor-lead { font-size: 13px; color: var(--purple); line-height: 1.65; margin-bottom: 1.25rem; }
+  .mentor-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+  .mentor-stat {
+    background: rgba(255,255,255,0.75); border-radius: var(--radius-md);
+    padding: 1rem; text-align: center;
+  }
+  .mentor-num {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.8rem; color: var(--purple); display: block; line-height: 1;
+  }
+  .mentor-lbl { font-size: 11px; color: var(--purple-dark); margin-top: 5px; line-height: 1.3; }
+
+  /* ── PUBLICATIONS ── */
+  .pub-strip {
+    background: var(--bg-card); border: 0.5px solid var(--border);
+    border-radius: var(--radius-lg); padding: 1.5rem;
+    display: flex; align-items: center; gap: 2rem; flex-wrap: wrap;
+    box-shadow: var(--shadow-sm);
+  }
+  .pub-stat { text-align: center; min-width: 80px; }
+  .pub-num {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2rem; color: var(--coral); display: block; line-height: 1;
+  }
+  .pub-lbl { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 3px; }
+  .pub-divider { width: 1px; height: 52px; background: var(--border); }
+  .pub-link { color: var(--teal); font-size: 13px; font-weight: 500; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; }
+  .pub-link:hover { text-decoration: underline; }
+
+  /* ── AWARDS ── */
+  .award-list { display: grid; gap: 10px; }
+  .award-item {
+    display: flex; align-items: flex-start; gap: 12px;
+    padding: 0.9rem 1rem; background: var(--bg-card);
+    border: 0.5px solid var(--border); border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+  }
+  .award-item i { font-size: 18px; color: var(--coral); flex-shrink: 0; margin-top: 1px; }
+  .award-text { font-size: 13px; color: var(--text-secondary); line-height: 1.55; }
+
+  /* ── EDU ── */
+  .edu-list { display: grid; gap: 10px; }
+  .edu-item {
+    display: flex; gap: 14px; padding: 0.9rem 1rem;
+    background: var(--bg-card); border: 0.5px solid var(--border);
+    border-radius: var(--radius-md); align-items: flex-start;
+  }
+  .edu-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--purple); flex-shrink: 0; margin-top: 5px; }
+  .edu-dot.coral { background: var(--coral); }
+  .edu-degree { font-size: 14px; font-weight: 500; color: var(--text-primary); }
+  .edu-school { font-size: 12px; color: var(--text-muted); }
+
+  /* ── QUOTE ── */
+  .quote-block {
+    border-left: 3px solid var(--teal); padding: 1rem 1rem 1rem 1.5rem;
+    background: var(--teal-light); border-radius: 0 var(--radius-md) var(--radius-md) 0;
+    margin-top: 1.5rem;
+  }
+  .quote-text { font-family: 'DM Serif Display', serif; font-size: 1.05rem; color: var(--teal-dark); line-height: 1.6; font-style: italic; }
+  .quote-attr { font-size: 12px; color: var(--teal); margin-top: 8px; font-weight: 500; }
+
+  /* ── CONTACT ── */
+  .contact-section {
+    background: linear-gradient(135deg, var(--teal-dark), var(--purple));
+    padding: 3.5rem 2rem; text-align: center; margin-top: 1px;
+  }
+  .contact-title { font-family: 'DM Serif Display', serif; font-size: 2rem; color: #fff; font-weight: 400; margin-bottom: 0.5rem; }
+  .contact-sub { font-size: 14px; color: rgba(255,255,255,0.65); margin-bottom: 2rem; }
+  .contact-links { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; }
+  .contact-link {
+    color: var(--teal-pale); font-size: 14px; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 9px 18px; border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 24px; transition: all 0.2s;
+  }
+  .contact-link:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.4); color: #fff; }
+
+  /* ── FOOTER ── */
+  footer {
+    text-align: center; padding: 1.25rem;
+    font-size: 12px; color: var(--text-muted);
+    background: var(--teal-dark); color: rgba(255,255,255,0.4);
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+  .hero-inner > * { animation: fadeUp 0.6s ease both; }
+  .hero-inner > *:nth-child(1) { animation-delay: 0.05s; }
+  .hero-inner > *:nth-child(2) { animation-delay: 0.15s; }
+  .hero-inner > *:nth-child(3) { animation-delay: 0.25s; }
+  .hero-inner > *:nth-child(4) { animation-delay: 0.35s; }
+  .hero-inner > *:nth-child(5) { animation-delay: 0.45s; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 600px) {
+    nav .nav-links { display: none; }
+    .hero { padding: 3rem 1.25rem 2.5rem; }
+    .container { padding: 0 1.25rem; }
+    .hero-stats { gap: 1.5rem; }
+    .contact-links { flex-direction: column; align-items: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="#">Shaji Abraham, <em>Ph.D.</em></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#why-hire">Why hire me</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge"><i class="ti ti-dna-2"></i> Ph.D. Scientist · Mentor · Leader</div>
+    <h1>Shaji Abraham,<br><em>Ph.D.</em></h1>
+    <p class="hero-subtitle">Sr. Scientist | Immuno-Oncology · Antibody Drug Discovery · Bioanalytical Sciences · Translational Research · Biologics · Cancer Immunology</p>
+    <div class="hero-stats">
+      <div><span class="stat-num">15+</span><span class="stat-label">Years experience</span></div>
+      <div><span class="stat-num">35</span><span class="stat-label">Biologic candidates</span></div>
+      <div><span class="stat-num">25</span><span class="stat-label">Publications</span></div>
+      <div><span class="stat-num">2</span><span class="stat-label">Patents</span></div>
+      <div><span class="stat-num">20+</span><span class="stat-label">Scientists mentored</span></div>
+    </div>
+    <div class="hero-cta">
+      <a class="btn btn-white" href="#contact"><i class="ti ti-mail"></i> Get in touch</a>
+      <a class="btn btn-outline" href="https://www.linkedin.com/in/shajiabrahampaul/" target="_blank"><i class="ti ti-brand-linkedin"></i> LinkedIn</a>
+      <a class="btn btn-outline" href="https://scholar.google.com/scholar?q=Shaji+Abraham" target="_blank"><i class="ti ti-book"></i> Publications</a>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div id="about" class="container">
+  <div class="section">
+    <p class="section-eyebrow">About</p>
+    <h2 class="section-title">Scientist. Discoverer. Mentor.</h2>
+    <p class="about-text">
+      I am a scientist with <strong>15+ years</strong> of experience at the intersection of biologics, translational research, and cancer immunology. My work spans the full discovery continuum — from <strong>target identification</strong> through <strong>lead validation</strong> — with deep expertise in antibody therapeutics, bioanalytical sciences, and high-throughput screening. I've contributed to advancing <strong>35 biologic candidates across 7 oncology indications</strong> and led 8+ academic drug discovery programs.<br><br>
+      Beyond the bench, I'm a committed <strong>mentor and scientific leader</strong> who brings sincerity, warmth, and relentless curiosity to every team I join. I thrive in collaborative environments, stay current with emerging technologies — including earning a <strong>2026 AI certification</strong> — and take genuine pride in helping colleagues succeed alongside me.
+    </p>
+  </div>
+</div>
+
+<!-- WHY HIRE ME -->
+<div id="why-hire" class="container">
+  <div class="section">
+    <p class="section-eyebrow">Why hire me</p>
+    <h2 class="section-title">What I bring to your team</h2>
+    <div class="value-banner">
+      <div class="value-banner-eyebrow">At a glance — for hiring managers</div>
+      <div class="value-grid">
+        <div class="vp">
+          <div class="vp-icon"><i class="ti ti-rocket"></i></div>
+          <div class="vp-title">Day-one productivity</div>
+          <div class="vp-desc">Deep hands-on mastery across assay platforms, cloning, and HTS means minimal ramp-up — I contribute immediately</div>
+        </div>
+        <div class="vp">
+          <div class="vp-icon"><i class="ti ti-target"></i></div>
+          <div class="vp-title">End-to-end ownership</div>
+          <div class="vp-desc">From hypothesis to IND-enabling data package — I've led complete programs, not just single experiments</div>
+        </div>
+        <div class="vp">
+          <div class="vp-icon"><i class="ti ti-users"></i></div>
+          <div class="vp-title">Team multiplier</div>
+          <div class="vp-desc">20+ scientists mentored. I elevate the people around me, improving team throughput and data quality</div>
+        </div>
+        <div class="vp">
+          <div class="vp-icon"><i class="ti ti-trending-up"></i></div>
+          <div class="vp-title">Proven impact</div>
+          <div class="vp-desc">50% faster assay turnaround, 70% screening efficiency gains, 35 biologic candidates advanced</div>
+        </div>
+        <div class="vp">
+          <div class="vp-icon"><i class="ti ti-shield-check"></i></div>
+          <div class="vp-title">Regulatory-ready</div>
+          <div class="vp-desc">GLP/GxP documentation, ALCOA+ standards, IRB/IACUC protocol support, IND/BLA-contributory experience</div>
+        </div>
+        <div class="vp">
+          <div class="vp-icon"><i class="ti ti-sparkles"></i></div>
+          <div class="vp-title">Adaptive & future-ready</div>
+          <div class="vp-desc">2026 AI certification alongside 15+ years of wet-lab mastery — embracing new tools to make science faster</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SOFT SKILLS -->
+<div class="container">
+  <div class="section">
+    <p class="section-eyebrow">Character &amp; professional traits</p>
+    <h2 class="section-title">The person behind the science</h2>
+    <div class="soft-grid">
+      <div class="soft-card">
+        <div class="soft-top"><span class="soft-icon" style="color:#1D9E75"><i class="ti ti-bolt"></i></span><span class="soft-name">Hard working</span></div>
+        <div class="soft-proof">Sustained 15+ years of high-output research across academia and pharma — from $90K grants secured to 200+ antibodies screened</div>
+        <div class="soft-bar"><div class="soft-bar-fill" style="width:97%;background:linear-gradient(90deg,#1D9E75,#9FE1CB)"></div></div>
+      </div>
+      <div class="soft-card">
+        <div class="soft-top"><span class="soft-icon" style="color:#534AB7"><i class="ti ti-heart-handshake"></i></span><span class="soft-name">Sincere &amp; dependable</span></div>
+        <div class="soft-proof">Trusted as IRB/IACUC institutional lead and GLP compliance owner — colleagues rely on my documentation and follow-through</div>
+        <div class="soft-bar"><div class="soft-bar-fill" style="width:95%;background:linear-gradient(90deg,#534AB7,#AFA9EC)"></div></div>
+      </div>
+      <div class="soft-card">
+        <div class="soft-top"><span class="soft-icon" style="color:#D85A30"><i class="ti ti-mood-smile"></i></span><span class="soft-name">Congenial &amp; collaborative</span></div>
+        <div class="soft-proof">Regularly presented to cross-functional groups of 25–30 stakeholders; builds bridges between discovery, analytics, and leadership</div>
+        <div class="soft-bar"><div class="soft-bar-fill" style="width:93%;background:linear-gradient(90deg,#D85A30,#F0997B)"></div></div>
+      </div>
+      <div class="soft-card">
+        <div class="soft-top"><span class="soft-icon" style="color:#185FA5"><i class="ti ti-bulb"></i></span><span class="soft-name">Lifelong learner</span></div>
+        <div class="soft-proof">Added an M.S. in Bioinformatics mid-career; earned a 2026 AI certification — always expanding the toolkit to stay at the frontier</div>
+        <div class="soft-bar"><div class="soft-bar-fill" style="width:96%;background:linear-gradient(90deg,#185FA5,#85B7EB)"></div></div>
+      </div>
+      <div class="soft-card">
+        <div class="soft-top"><span class="soft-icon" style="color:#0F6E56"><i class="ti ti-hand-stop"></i></span><span class="soft-name">Genuinely helpful</span></div>
+        <div class="soft-proof">Mentored 20+ trainees, contributed to SOP development, served as adjunct faculty and consultant beyond the lab</div>
+        <div class="soft-bar"><div class="soft-bar-fill" style="width:98%;background:linear-gradient(90deg,#0F6E56,#5DCAA5)"></div></div>
+      </div>
+      <div class="soft-card">
+        <div class="soft-top"><span class="soft-icon" style="color:#BA7517"><i class="ti ti-eye"></i></span><span class="soft-name">Detail-oriented</span></div>
+        <div class="soft-proof">ALCOA+ data integrity owner across GLP/GxP environments — precision in documentation that supports regulatory submissions</div>
+        <div class="soft-bar"><div class="soft-bar-fill" style="width:95%;background:linear-gradient(90deg,#BA7517,#EF9F27)"></div></div>
+      </div>
+    </div>
+    <div class="quote-block">
+      <div class="quote-text">"I don't just show up to run experiments — I show up to solve problems, grow the people around me, and leave every program stronger than I found it."</div>
+      <div class="quote-attr">— Shaji Abraham, Ph.D.</div>
+    </div>
+  </div>
+</div>
+
+<!-- CORE EXPERTISE -->
+<div id="expertise" class="container">
+  <div class="section">
+    <p class="section-eyebrow">Core expertise</p>
+    <h2 class="section-title">Technical capabilities</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon"><i class="ti ti-microscope"></i></div>
+        <div class="skill-name">Antibody screening</div>
+        <div class="skill-desc">200+ monoclonal &amp; 100+ bispecific antibody candidates screened across oncology indications</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><i class="ti ti-dna"></i></div>
+        <div class="skill-name">Assay development</div>
+        <div class="skill-desc">ELISA, MSD, cell-based bioassays, flow cytometry, high-content imaging — design to optimization</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><i class="ti ti-flask"></i></div>
+        <div class="skill-name">Translational research</div>
+        <div class="skill-desc">8+ preclinical programs from mechanistic hypothesis through IND-enabling validation</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><i class="ti ti-chart-dots"></i></div>
+        <div class="skill-name">Bioanalytical sciences</div>
+        <div class="skill-desc">Potency, binding &amp; specificity assays; GLP/GxP documentation; ALCOA+ data integrity</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><i class="ti ti-brain"></i></div>
+        <div class="skill-name">Data &amp; bioinformatics</div>
+        <div class="skill-desc">GraphPad Prism, FlowJo, microarray analysis, NGS know-how, statistical visualization</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><i class="ti ti-topology-star-3"></i></div>
+        <div class="skill-name">Molecular biology</div>
+        <div class="skill-desc">CRISPR-Cas9, siRNA/shRNA, cloning vectors, stable cell lines, qPCR, lentiviral constructs &amp; more</div>
+      </div>
+    </div>
+
+    <!-- MOLBIO DEEP DIVE -->
+    <div class="molbio-box">
+      <div class="molbio-header-row">
+        <i class="ti ti-dna-2"></i>
+        <div>
+          <div class="molbio-header-title">Molecular biology — deep expertise</div>
+          <div class="molbio-header-sub">Gene perturbation · Cloning &amp; vectors · Stable cell line generation · Software tools</div>
+        </div>
+      </div>
+      <div class="tab-bar">
+        <button class="tab-btn active" onclick="switchTab(event,'tab-techniques')">Techniques</button>
+        <button class="tab-btn" onclick="switchTab(event,'tab-vectors')">Cloning &amp; stable lines</button>
+        <button class="tab-btn" onclick="switchTab(event,'tab-software')">Software</button>
+      </div>
+
+      <div id="tab-techniques" class="tab-content active">
+        <p class="sub-label">Gene perturbation &amp; editing</p>
+        <div class="tag-cloud">
+          <span class="tag tag-teal">CRISPR-Cas9 genome editing</span>
+          <span class="tag tag-teal">siRNA knockdown</span>
+          <span class="tag tag-teal">shRNA knockdown</span>
+          <span class="tag tag-teal">Nucleofection</span>
+          <span class="tag tag-teal">RNA interference (RNAi)</span>
+          <span class="tag tag-teal">Transient transfection</span>
+        </div>
+        <p class="sub-label">Nucleic acid techniques</p>
+        <div class="tag-cloud">
+          <span class="tag tag-purple">qPCR / RT-PCR</span>
+          <span class="tag tag-purple">cDNA library screening</span>
+          <span class="tag tag-purple">RNA analysis</span>
+          <span class="tag tag-purple">Microarray analysis</span>
+          <span class="tag tag-purple">NGS (know-how)</span>
+          <span class="tag tag-purple">miRNA profiling</span>
+        </div>
+        <p class="sub-label">Protein &amp; expression</p>
+        <div class="tag-cloud">
+          <span class="tag tag-coral">Recombinant protein expression</span>
+          <span class="tag tag-coral">Protein purification</span>
+          <span class="tag tag-coral">LC-MS proteomics</span>
+          <span class="tag tag-coral">Western blot</span>
+          <span class="tag tag-coral">Immunoprecipitation</span>
+          <span class="tag tag-coral">Immunofluorescence</span>
+        </div>
+      </div>
+
+      <div id="tab-vectors" class="tab-content">
+        <p class="sub-label">Cloning vector systems</p>
+        <div class="vector-grid">
+          <div class="vector-card"><div class="vector-type">Lentiviral</div><div class="vector-name">Lentiviral expression vectors</div><div class="vector-use">Stable gene delivery into dividing &amp; non-dividing mammalian cells; shRNA constructs; reporter gene integration</div></div>
+          <div class="vector-card"><div class="vector-type">Plasmid — mammalian</div><div class="vector-name">pcDNA, pCMV, pEF series</div><div class="vector-use">Transient &amp; stable overexpression; promoter-driven reporter assays (luciferase, GFP)</div></div>
+          <div class="vector-card"><div class="vector-type">Plasmid — bacterial</div><div class="vector-name">pET, pGEX series</div><div class="vector-use">Recombinant protein expression in E. coli; His-tag &amp; GST-fusion constructs</div></div>
+          <div class="vector-card"><div class="vector-type">CRISPR delivery</div><div class="vector-name">pSpCas9, lentiCRISPRv2</div><div class="vector-use">Cas9 + guide RNA for gene knockout; knock-in via HDR template co-transfection</div></div>
+          <div class="vector-card"><div class="vector-type">Reporter / biosensor</div><div class="vector-name">pGL4, pNFκB-luc, GFP/mCherry fusions</div><div class="vector-use">Pathway activity reporters for cell-based assays and MoA studies</div></div>
+          <div class="vector-card"><div class="vector-type">Retroviral</div><div class="vector-name">pMSCV, pBABE series</div><div class="vector-use">Stable integration; constitutively expressing stable cell line generation</div></div>
+        </div>
+        <p class="sub-label" style="margin-top:1.25rem">Stable cell line generation</p>
+        <div class="tag-cloud">
+          <span class="tag tag-blue">Antibiotic selection (G418, puromycin, hygromycin, blasticidin)</span>
+          <span class="tag tag-blue">Single-cell cloning by limiting dilution</span>
+          <span class="tag tag-blue">FACS-based clonal isolation</span>
+          <span class="tag tag-blue">Stable shRNA knockdown lines</span>
+          <span class="tag tag-blue">Stable lentiviral overexpression lines</span>
+          <span class="tag tag-blue">CRISPR knockout stable clones</span>
+          <span class="tag tag-blue">Clone validation by PCR, sequencing &amp; Western blot</span>
+          <span class="tag tag-blue">Functional validation via cell-based assays</span>
+        </div>
+      </div>
+
+      <div id="tab-software" class="tab-content">
+        <p class="sub-label">Data analysis &amp; statistics</p>
+        <div class="sw-grid">
+          <div class="sw-card"><i class="ti ti-chart-line" style="color:#534AB7"></i><div><div class="sw-name">GraphPad Prism</div><div class="sw-use">Dose-response curves, statistical tests, publication-ready graphs</div></div></div>
+          <div class="sw-card"><i class="ti ti-filter" style="color:#534AB7"></i><div><div class="sw-name">FlowJo</div><div class="sw-use">Flow cytometry analysis, gating strategies, multi-panel immunophenotyping</div></div></div>
+          <div class="sw-card"><i class="ti ti-table" style="color:#534AB7"></i><div><div class="sw-name">Excel / R (basic)</div><div class="sw-use">Data organization, pivot analysis, biostatistics support</div></div></div>
+        </div>
+        <p class="sub-label">Molecular cloning &amp; sequence analysis</p>
+        <div class="sw-grid">
+          <div class="sw-card"><i class="ti ti-dna" style="color:#1D9E75"></i><div><div class="sw-name">SnapGene</div><div class="sw-use">Plasmid design, restriction mapping, cloning simulation</div></div></div>
+          <div class="sw-card"><i class="ti ti-dna" style="color:#1D9E75"></i><div><div class="sw-name">Benchling</div><div class="sw-use">Molecular biology ELN, CRISPR guide RNA design, team collaboration</div></div></div>
+          <div class="sw-card"><i class="ti ti-code" style="color:#1D9E75"></i><div><div class="sw-name">NCBI / BLAST</div><div class="sw-use">Sequence alignment, homology search, primer validation</div></div></div>
+          <div class="sw-card"><i class="ti ti-tools" style="color:#1D9E75"></i><div><div class="sw-name">Primer3 / Primer-BLAST</div><div class="sw-use">PCR primer design for qPCR, genotyping, and cloning</div></div></div>
+        </div>
+        <p class="sub-label">Imaging &amp; high-content analysis</p>
+        <div class="sw-grid">
+          <div class="sw-card"><i class="ti ti-photo-scan" style="color:#D85A30"></i><div><div class="sw-name">ImageJ / FIJI</div><div class="sw-use">Immunofluorescence quantification, western blot densitometry</div></div></div>
+          <div class="sw-card"><i class="ti ti-chart-histogram" style="color:#D85A30"></i><div><div class="sw-name">Columbus / Harmony</div><div class="sw-use">High-content confocal imaging analysis, automated cell phenotyping</div></div></div>
+        </div>
+        <p class="sub-label">Bioinformatics &amp; omics</p>
+        <div class="sw-grid">
+          <div class="sw-card"><i class="ti ti-brand-python" style="color:#BA7517"></i><div><div class="sw-name">GEO / Bioconductor</div><div class="sw-use">Microarray &amp; expression data mining, differential expression analysis</div></div></div>
+          <div class="sw-card"><i class="ti ti-topology-ring-3" style="color:#BA7517"></i><div><div class="sw-name">STRING / Cytoscape</div><div class="sw-use">Protein interaction networks, pathway visualization</div></div></div>
+          <div class="sw-card"><i class="ti ti-file-spreadsheet" style="color:#BA7517"></i><div><div class="sw-name">IPA (Ingenuity)</div><div class="sw-use">Pathway &amp; upstream regulator analysis for omics datasets</div></div></div>
+        </div>
+        <p class="sub-label">Documentation &amp; compliance</p>
+        <div class="sw-grid">
+          <div class="sw-card"><i class="ti ti-notebook" style="color:#888780"></i><div><div class="sw-name">Electronic Lab Notebooks (ELN)</div><div class="sw-use">GLP/GxP-compliant records; ALCOA+ data integrity standards</div></div></div>
+          <div class="sw-card"><i class="ti ti-cloud" style="color:#888780"></i><div><div class="sw-name">LIMS platforms</div><div class="sw-use">Sample tracking, assay data management, regulatory audit trails</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- EXPERIENCE -->
+<div id="experience" class="container">
+  <div class="section">
+    <p class="section-eyebrow">Career timeline</p>
+    <h2 class="section-title">Experience</h2>
+    <div class="timeline">
+      <div class="exp-item">
+        <div class="exp-dot"></div>
+        <div class="exp-role">Sr. Research Scientist — Immuno-Oncology &amp; Antibody Screening</div>
+        <div class="exp-company">Immunome Inc. · Exton, PA</div>
+        <div class="exp-date">Apr 2023 – Oct 2024</div>
+        <ul class="exp-bullets">
+          <li>Led HTS for patient-derived mAbs across 7 oncology indications; advanced 20 lead molecules into downstream characterization</li>
+          <li>Reduced assay turnaround by 50%; increased screening efficiency by 70% via flow cytometry workflows</li>
+          <li>Presented data-driven insights to ~25 stakeholders across Discovery, Bioanalytic &amp; Program Leadership</li>
+          <li>Authored assay development protocols and qualification reports supporting regulatory submissions</li>
+        </ul>
+      </div>
+      <div class="exp-item">
+        <div class="exp-dot purple"></div>
+        <div class="exp-role">Sr. Research Scientist — Biotherapeutics (Contract)</div>
+        <div class="exp-company">Incyte Inc. · Wilmington, DE</div>
+        <div class="exp-date">Apr 2022 – Mar 2023</div>
+        <ul class="exp-bullets">
+          <li>Characterized 100+ bispecific antibody candidates using ELISA, MSD, flow cytometry &amp; Western blot</li>
+          <li>Generated IND-enabling data packages; contributed analytical content supporting go/no-go decisions</li>
+          <li>Presented findings to ~30 cross-functional stakeholders</li>
+        </ul>
+      </div>
+      <div class="exp-item">
+        <div class="exp-dot"></div>
+        <div class="exp-role">Sr. Scientist / Lead Researcher — Preclinical &amp; Translational Research</div>
+        <div class="exp-company">Thomas Jefferson University · Philadelphia, PA</div>
+        <div class="exp-date">Feb 2012 – Oct 2021</div>
+        <ul class="exp-bullets">
+          <li>Led 8+ drug discovery projects in platelet biology; advanced 4 therapeutic targets from hypothesis to translational validation</li>
+          <li>Engineered 100+ plasmid &amp; lentiviral constructs for gene perturbation and MoA studies</li>
+          <li>Evaluated 4+ small-molecule inhibitors using CRISPR-Cas9, RNA interference, RT-PCR, and qPCR</li>
+          <li>Produced 4 peer-reviewed publications, 1 patent, 10 national/international conference presentations</li>
+          <li>Mentored 15+ students and junior scientists; served as institutional regulatory lead for IRB/IACUC protocols</li>
+        </ul>
+      </div>
+      <div class="exp-item">
+        <div class="exp-dot purple"></div>
+        <div class="exp-role">Post-Doctoral Fellow — Cancer Biology</div>
+        <div class="exp-company">Baylor College of Medicine &amp; Purdue University</div>
+        <div class="exp-date">Earlier career</div>
+        <ul class="exp-bullets">
+          <li>Conducted mechanistic oncology research in prostate and bladder cancer models</li>
+          <li>Secured $90K Department of Defense training grant for prostate cancer research</li>
+          <li>Authored 5 peer-reviewed publications; mentored 5 trainees from undergraduate to doctoral level</li>
+        </ul>
+      </div>
+      <div class="exp-item">
+        <div class="exp-dot"></div>
+        <div class="exp-role">Clinical Research Coordinator</div>
+        <div class="exp-company">Cooper University Hospital · Camden, NJ</div>
+        <div class="exp-date">Earlier career</div>
+        <ul class="exp-bullets">
+          <li>Developed informed consent forms for industry-sponsored clinical trials; obtained IRB approval</li>
+        </ul>
+      </div>
+      <div class="exp-item">
+        <div class="exp-dot purple"></div>
+        <div class="exp-role">Molecular &amp; Cellular Biology Consultant | Adjunct Faculty | Biochemistry Lecturer</div>
+        <div class="exp-company">Integral Molecular · Stockton College of NJ · Bombay University</div>
+        <div class="exp-date">Various</div>
+        <ul class="exp-bullets">
+          <li>Developed and optimized biosensor-based assay platforms at Integral Molecular</li>
+          <li>Lectured in Biochemistry at Stockton College (NJ) and Bombay University (India)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MENTORSHIP -->
+<div class="container">
+  <div class="section">
+    <p class="section-eyebrow">Mentorship &amp; leadership</p>
+    <h2 class="section-title">Growing the next generation</h2>
+    <div class="mentor-box">
+      <div class="mentor-box-title"><i class="ti ti-users" style="margin-right:8px;vertical-align:-3px"></i>Invested in people, not just programs</div>
+      <p class="mentor-lead">A defining part of my career has been mentoring young scientists — from undergraduates to doctoral candidates. I believe great science requires great people, and I invest in both through hands-on coaching, rigorous experimental guidance, and fostering independent thinking.</p>
+      <div class="mentor-stats">
+        <div class="mentor-stat"><span class="mentor-num">20+</span><div class="mentor-lbl">Trainees mentored</div></div>
+        <div class="mentor-stat"><span class="mentor-num">Adjunct</span><div class="mentor-lbl">Faculty, Stockton College NJ</div></div>
+        <div class="mentor-stat"><span class="mentor-num">Lecturer</span><div class="mentor-lbl">Biochemistry, Bombay Univ.</div></div>
+        <div class="mentor-stat"><span class="mentor-num">IRB / IACUC</span><div class="mentor-lbl">Institutional regulatory lead</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PUBLICATIONS -->
+<div class="container">
+  <div class="section">
+    <p class="section-eyebrow">Publications &amp; intellectual property</p>
+    <h2 class="section-title">Research impact</h2>
+    <div class="pub-strip">
+      <div class="pub-stat"><span class="pub-num">25</span><span class="pub-lbl">Publications</span></div>
+      <div class="pub-divider"></div>
+      <div class="pub-stat"><span class="pub-num">2</span><span class="pub-lbl">Patents</span></div>
+      <div class="pub-divider"></div>
+      <div style="flex:1;min-width:180px">
+        <p style="font-size:13px;color:#555;line-height:1.6;margin-bottom:0.5rem">Including patents on thrombosis treatment (anti-mir, Thomas Jefferson University) and TIG-1 cDNA identification (SUNY Health Science Center). Full publication list on Google Scholar.</p>
+        <a class="pub-link" href="https://scholar.google.com/scholar?q=Shaji+Abraham" target="_blank"><i class="ti ti-external-link"></i> View full list on Google Scholar</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- AWARDS -->
+<div class="container">
+  <div class="section">
+    <p class="section-eyebrow">Awards &amp; recognition</p>
+    <h2 class="section-title">Honors</h2>
+    <div class="award-list">
+      <div class="award-item"><i class="ti ti-award"></i><span class="award-text">Best Poster Award — 43rd Annual Philadelphia Workshop on Hemostasis, Thrombosis &amp; Atherosclerosis</span></div>
+      <div class="award-item"><i class="ti ti-certificate"></i><span class="award-text">Patent Award #10517888 — Treatment and prevention of thrombosis using an anti-mir (Thomas Jefferson University)</span></div>
+      <div class="award-item"><i class="ti ti-certificate"></i><span class="award-text">Patent Award — Identification of TIG-1 cDNA (SUNY Health Science Center at Brooklyn)</span></div>
+      <div class="award-item"><i class="ti ti-trophy"></i><span class="award-text">Post-Doctoral Grant, Oncology Research — Department of Defense / NIH, USA</span></div>
+      <div class="award-item"><i class="ti ti-speakerphone"></i><span class="award-text">Multiple invited oral presentations at AHA, ASH, ISTH, and Philadelphia Hemostasis Workshop (national &amp; international)</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- EDUCATION -->
+<div class="container">
+  <div class="section">
+    <p class="section-eyebrow">Education &amp; credentials</p>
+    <h2 class="section-title">Academic background</h2>
+    <div class="edu-list">
+      <div class="edu-item"><div class="edu-dot"></div><div><div class="edu-degree">Ph.D. — Microbiology &amp; Immunology</div><div class="edu-school">SUNY Health Science Center at Brooklyn, NY</div></div></div>
+      <div class="edu-item"><div class="edu-dot"></div><div><div class="edu-degree">M.S. — Bioinformatics (GPA 3.9)</div><div class="edu-school">University of the Sciences, Philadelphia, PA · Batch 2011</div></div></div>
+      <div class="edu-item"><div class="edu-dot"></div><div><div class="edu-degree">M.Sc. — Biochemistry (Rank Holder)</div><div class="edu-school">Bombay University, India</div></div></div>
+      <div class="edu-item"><div class="edu-dot"></div><div><div class="edu-degree">B.Sc. — Microbiology, Immunology &amp; Biochemistry</div><div class="edu-school">Bombay University, India</div></div></div>
+      <div class="edu-item"><div class="edu-dot coral"></div><div><div class="edu-degree">Certification — Clinical Research (Specialized Trials Administration, 2008)</div><div class="edu-school">University of California, San Diego</div></div></div>
+      <div class="edu-item"><div class="edu-dot coral"></div><div><div class="edu-degree">Certification — Generalist AI Mastermind INTL (2026)</div><div class="edu-school">Outskill Generalist AI Web Training</div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="contact-section">
+  <div class="contact-title">Let's connect</div>
+  <p class="contact-sub">Open to Sr. Scientist, Principal Scientist, and related roles in drug discovery &amp; biotherapeutics</p>
+  <div class="contact-links">
+    <a class="contact-link" href="mailto:shajiabraham2024.JB@gmail.com"><i class="ti ti-mail"></i> shajiabraham2024.JB@gmail.com</a>
+    <a class="contact-link" href="tel:8563834795"><i class="ti ti-phone"></i> 856-383-4795</a>
+    <a class="contact-link" href="https://www.linkedin.com/in/shajiabrahampaul/" target="_blank"><i class="ti ti-brand-linkedin"></i> LinkedIn</a>
+    <a class="contact-link" href="https://scholar.google.com/scholar?q=Shaji+Abraham" target="_blank"><i class="ti ti-book"></i> Google Scholar</a>
+  </div>
+</div>
+
+<footer>
+  &copy; 2026 Shaji Abraham, Ph.D. · Built with care.
+</footer>
+
+<script>
+function switchTab(e, tabId) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+  e.target.classList.add('active');
+  document.getElementById(tabId).classList.add('active');
+}
+</script>
+</body>
+</html>
